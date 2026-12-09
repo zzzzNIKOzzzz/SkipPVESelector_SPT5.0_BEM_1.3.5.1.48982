@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>SkipPVESelector</AssemblyName>
+    <Description>Skips the game mode selection screen and forces PVE mode in SPT 5.0</Description>
+    <Version>1.0.0</Version>
+    <Authors>zzzNIKOzzz</Authors>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>SkipPVESelector</RootNamespace>
+    
+    <!-- Целевая платформа SPT 5.0 -->
+    <TargetFramework>net10.0</TargetFramework>
+    
+    <NoWarn>MSB3277;MSB3246</NoWarn>
+    <GamePath>D:\Games\EscapeFromTarkov\</GamePath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(GamePath)\BepInEx\core\*.dll">
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="$(GamePath)\BepInEx\interop\*.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
